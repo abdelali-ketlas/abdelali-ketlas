@@ -47,7 +47,7 @@
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" />
-  <img src="https://cdn.simpleicons.org/oracle/F80000" width="48" height="48" title="Oracle Database" />
+  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
 </p>
 
 ### DevOps & Cloud Computing
@@ -105,6 +105,11 @@
   <img src="https://skillicons.dev/icons?i=vscode,idea,arduino,latex" />
 </p>
 
+<p>
+  <img src="https://img.shields.io/badge/SQL_Developer-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
+  <img src="https://img.shields.io/badge/Draw.io-F08705?style=for-the-badge&logo=diagramsdotnet&logoColor=white" />
+</p>
+
 ---
 
 ## 📚 Currently Learning & Exploring
@@ -149,6 +154,21 @@
 
 ---
 
+## 🐍 Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/abdelali-ketlas/abdelali-ketlas/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/abdelali-ketlas/abdelali-ketlas/output/github-snake.svg" />
+    <img alt="GitHub Contribution Snake"
+      src="https://raw.githubusercontent.com/abdelali-ketlas/abdelali-ketlas/output/github-snake.svg" />
+  </picture>
+</p>
+
+---
+
 ## 🌐 Connect With Me
 
 <p align="center">
@@ -156,6 +176,8 @@
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
+
+---
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=abdelali-ketlas&label=Profile%20Views&color=7aa2f7&style=flat" />
